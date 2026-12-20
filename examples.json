@@ -1,0 +1,125 @@
+{
+  "1206": {
+    "features": {
+      "ctype": "1+1+3",
+      "type_confidence": 0.666,
+      "type_top3": [
+        [
+          "1+1+3",
+          0.666
+        ],
+        [
+          "4-NOISE",
+          0.104
+        ],
+        [
+          "4R2",
+          0.097
+        ]
+      ],
+      "depth_est_m": 5.1,
+      "state": "shallow",
+      "vowel": "i",
+      "vowel_i_prob": 0.997,
+      "direction_ast": "level",
+      "direction_ast_conf": 0.978,
+      "duration_est_s": 0.9,
+      "duration_mode": "padded (wav-1.0s)",
+      "duration_rule_dir": "level",
+      "direction_final": "level",
+      "spectral_peak_hz": 5800.8,
+      "register": "social_core",
+      "social_context": "social"
+    },
+    "languages": {
+      "ru": "Состояние: мелководье (≈≤10 м); гласноподобный оттенок: i-подобный (мелководный); движение: ровное движение / неопределённо; тип коды: 1+1+3 (уверенность 67%); регистр: социальное ядро (контакт/обмен); социальный контекст: вероятно социальное взаимодействие/контакт. Вероятностная интерпретация по акустике; не доказанный перевод.",
+      "en": "State: shallow water (≈≤10 m); vowel-like quality: i-like (shallow); movement: level / uncertain; coda type: 1+1+3 (confidence 67%); register: social core (contact/exchange); social context: likely social interaction/contact. Probabilistic acoustic interpretation; not a proven translation.",
+      "pt": "Estado: águas rasas (≈≤10 m); qualidade vocálica: semelhante a 'i' (raso); movimento: movimento nivelado / incerto; tipo de coda: 1+1+3 (confiança 67%); registro: núcleo social (contacto/intercâmbio); contexto social: provavelmente interação/contacto social. Interpretação acústica probabilística; não é uma tradução comprovada.",
+      "es": "Estado: aguas someras (≈≤10 m); calidad vocálica: similar a 'i' (someros); movimiento: movimiento nivelado / incierto; tipo de coda: 1+1+3 (confianza 67%); registro: núcleo social (contacto/intercambio); contexto social: probablemente interacción/contacto social. Interpretación acústica probabilística; no es una traducción comprobada.",
+      "ar": "الحالة: مياه ضحلة (≈≤10 م)؛ السمة الصوتية: شبيه بالـ i (ضحل)؛ الحركة: حركة مستوية / غير مؤكدة؛ نوع الكودا: 1+1+3 (الثقة 67%)؛ السجل: النواة الاجتماعية (تواصل/تبادل)؛ السياق الاجتماعي: على الأرجح تفاعل/تواصل اجتماعي. تفسير صوتي احتمالي؛ ليس ترجمة مثبتة.",
+      "zh": "状态：浅水区（≈≤10 米）；元音样特征：类似 i（浅水）；运动：平缓/不确定；尾音类型：1+1+3（置信度 67%）；语域：社交核心（联系/交流）；社交情境：可能是社交互动/联系。基于声学的概率性解释，并非已证实的翻译。"
+    }
+  },
+  "1260": {
+    "features": {
+      "ctype": "5R1",
+      "type_confidence": 0.432,
+      "type_top3": [
+        [
+          "5R1",
+          0.432
+        ],
+        [
+          "3D",
+          0.392
+        ],
+        [
+          "6i",
+          0.086
+        ]
+      ],
+      "depth_est_m": 81.0,
+      "state": "deep",
+      "vowel": "a",
+      "vowel_i_prob": 0.001,
+      "direction_ast": "down",
+      "direction_ast_conf": 0.997,
+      "duration_est_s": 0.31,
+      "duration_mode": "padded (wav-1.0s)",
+      "duration_rule_dir": "down",
+      "direction_final": "down",
+      "spectral_peak_hz": 6777.3,
+      "register": "deep_fast",
+      "social_context": "solitary"
+    },
+    "languages": {
+      "ru": "Состояние: глубоководное состояние (≈>30 м); гласноподобный оттенок: a-подобный (глубоководный); движение: погружается (спуск); тип коды: 5R1 (уверенность 43%); регистр: глубокий быстрый спуск; социальный контекст: вероятно одиночное/форгажное поведение. Вероятностная интерпретация по акустике; не доказанный перевод.",
+      "en": "State: deep-water state (≈>30 m); vowel-like quality: a-like (deep-water); movement: descending (diving); coda type: 5R1 (confidence 43%); register: deep fast descent; social context: likely solitary/foraging behaviour. Probabilistic acoustic interpretation; not a proven translation.",
+      "pt": "Estado: estado profundo (≈>30 m); qualidade vocálica: semelhante a 'a' (profundo); movimento: a descer (descida); tipo de coda: 5R1 (confiança 43%); registro: descida profunda e rápida; contexto social: provavelmente comportamento solitário/de forrageamento. Interpretação acústica probabilística; não é uma tradução comprovada.",
+      "es": "Estado: estado profundo (≈>30 m); calidad vocálica: similar a 'a' (profundo); movimiento: descendiendo (inmersión); tipo de coda: 5R1 (confianza 43%); registro: descenso profundo y rápido; contexto social: probablemente comportamiento solitario/de forrajeo. Interpretación acústica probabilística; no es una traducción comprobada.",
+      "ar": "الحالة: حالة عميقة (≈>30 م)؛ السمة الصوتية: شبيه بالـ a (عميق)؛ الحركة: هابط (غوص)؛ نوع الكودا: 5R1 (الثقة 43%)؛ السجل: هبوط عميق وسريع؛ السياق الاجتماعي: على الأرجح سلوك فردي/بحث عن الطعام. تفسير صوتي احتمالي؛ ليس ترجمة مثبتة.",
+      "zh": "状态：深水状态（≈>30 米）；元音样特征：类似 a（深水）；运动：下降（俯冲）；尾音类型：5R1（置信度 43%）；语域：深而快的俯冲；社交情境：可能是独处/觅食行为。基于声学的概率性解释，并非已证实的翻译。"
+    }
+  },
+  "1": {
+    "features": {
+      "ctype": "1+1+3",
+      "type_confidence": 0.651,
+      "type_top3": [
+        [
+          "1+1+3",
+          0.651
+        ],
+        [
+          "2+3",
+          0.206
+        ],
+        [
+          "4-NOISE",
+          0.075
+        ]
+      ],
+      "depth_est_m": 67.2,
+      "state": "deep",
+      "vowel": "i",
+      "vowel_i_prob": 0.655,
+      "direction_ast": "up",
+      "direction_ast_conf": 0.999,
+      "duration_est_s": 1.19,
+      "duration_mode": "padded (wav-1.0s)",
+      "duration_rule_dir": "level",
+      "direction_final": "up",
+      "spectral_peak_hz": 7285.2,
+      "register": "social_core",
+      "social_context": "social"
+    },
+    "languages": {
+      "ru": "Состояние: глубоководное состояние (≈>30 м); гласноподобный оттенок: i-подобный (мелководный); движение: всплывает (подъём); тип коды: 1+1+3 (уверенность 65%); регистр: социальное ядро (контакт/обмен); социальный контекст: вероятно социальное взаимодействие/контакт. Вероятностная интерпретация по акустике; не доказанный перевод.",
+      "en": "State: deep-water state (≈>30 m); vowel-like quality: i-like (shallow); movement: ascending (surfacing); coda type: 1+1+3 (confidence 65%); register: social core (contact/exchange); social context: likely social interaction/contact. Probabilistic acoustic interpretation; not a proven translation.",
+      "pt": "Estado: estado profundo (≈>30 m); qualidade vocálica: semelhante a 'i' (raso); movimento: a subir (subida); tipo de coda: 1+1+3 (confiança 65%); registro: núcleo social (contacto/intercâmbio); contexto social: provavelmente interação/contacto social. Interpretação acústica probabilística; não é uma tradução comprovada.",
+      "es": "Estado: estado profundo (≈>30 m); calidad vocálica: similar a 'i' (someros); movimiento: ascendiendo (emersión); tipo de coda: 1+1+3 (confianza 65%); registro: núcleo social (contacto/intercambio); contexto social: probablemente interacción/contacto social. Interpretación acústica probabilística; no es una traducción comprobada.",
+      "ar": "الحالة: حالة عميقة (≈>30 م)؛ السمة الصوتية: شبيه بالـ i (ضحل)؛ الحركة: صاعد (طفو)؛ نوع الكودا: 1+1+3 (الثقة 65%)؛ السجل: النواة الاجتماعية (تواصل/تبادل)؛ السياق الاجتماعي: على الأرجح تفاعل/تواصل اجتماعي. تفسير صوتي احتمالي؛ ليس ترجمة مثبتة.",
+      "zh": "状态：深水状态（≈>30 米）；元音样特征：类似 i（浅水）；运动：上升（上浮）；尾音类型：1+1+3（置信度 65%）；语域：社交核心（联系/交流）；社交情境：可能是社交互动/联系。基于声学的概率性解释，并非已证实的翻译。"
+    }
+  }
+}

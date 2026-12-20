@@ -1,0 +1,16 @@
+whale,sex,unit,birth_year_bound,age_min_2015,source
+ATWOOD,F,A,2005,10,spermwhalesdominica/whales/atwood
+FORK,F,U,2000,15,spermwhalesdominica/whales/fork
+PINCHY,F,F,1990,25,spermwhalesdominica/whales/pinchy
+FRUIT,F,A,1995,20,spermwhalesdominica/whales/fruit-salad
+JOCASTA,F,J,2005,10,spermwhalesdominica/whales/jocasta
+LAIUS,F,J,2005,10,spermwhalesdominica/whales/laius
+SOURSOP,F,A,2005,10,spermwhalesdominica/whales/soursop
+LADYO,F,A,1995,20,spermwhalesdominica/whales/lady-oracle
+JONAH,F,J,2016,-1,spermwhalesdominica/whales/jonah
+SOPH,F,J,2005,10,spermwhalesdominica/whales/test-whales-2
+SALLY,F,D,2005,10,spermwhalesdominica/whales/test-whales-copy
+TBB,F,S,,,spermwhalesdominica/whales/test-whales-copy-3
+SAM,F,S,,,spermwhalesdominica/whales/test-whales-copy-2
+TWEAK,,,2007,8,pinchy page: gave birth to Tweak in 2007
+NALGENE,,,,,unknown
