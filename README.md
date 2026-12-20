@@ -86,6 +86,16 @@ Codex independently retrained and audited the signal models in a separate journa
 
 See [docs/CODEX_UPDATE.md](docs/CODEX_UPDATE.md) for the detailed numbers and links.
 
+## Remote training run (2026-12-21, RTX 4090)
+
+- **Host:** `192.168.1.100`, Windows 11 Pro, 64 GB RAM, **NVIDIA RTX 4090 24 GB**, driver 621.47 / CUDA UMD 13.5.
+- **Storage:** 512 GB ADATA SX8200PNP NVMe, Linux partition reformatted **NTFS `D:`** (`WhaleData`, 511.7 GB free); the 300 MB EFI partition was left untouched.
+- **Environment:** Python 3.10, **torch 2.14.1+cu130** (CUDA 13.0), transformers 5.20.2; venv on `D:\whale-research\venv`.
+- **Data:** DSWP/WhAM audio `1503 files, 585 MB`; CESCAB glider clips `3.65 GB` + annotation table; log-mel cache `1382×64×124`.
+- **Training:** CNN type encoder, **1,360 clips / 19 classes / 20 epochs** on the 4090; saved `D:\whale-research\models\audio_cnn_final.pt`, `cnn_probe.joblib`, `ast_aux_probes.joblib`.
+- **AST probes:** depth log10 R² 0.884 (n=94), vowel acc 0.914 (AUC 0.967, n=93), shallow/deep acc 0.989 (AUC 0.992, n=92), direction acc 0.989/balanced 0.986 (n=94) — same-session ATWOOD, exploratory.
+- **Windows note:** console is cp1251; use `chcp 65001` and `PYTHONIOENCODING=utf-8` (or `--json` written as UTF-8) to print Russian/Arabic/Chinese.
+
 ## Training / reproducing
 
 The repository includes trainer code and derived metadata, but **no raw audio or primary annotation tables**.
