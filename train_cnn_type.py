@@ -46,7 +46,7 @@ def main():
     ap.add_argument("--seed", type=int, default=1)
     a = ap.parse_args()
     torch.manual_seed(a.seed); np.random.seed(a.seed); random.seed(a.seed)
-    device = "mps" if torch.backends.mps.is_available() else "cpu"
+    device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
     D = np.load(a.mel, allow_pickle=True)
     Xall = D["X"][:, None, :, :].astype(np.float32)
     labels = D["labels"].astype(str)

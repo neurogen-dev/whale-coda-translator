@@ -36,7 +36,7 @@ if __name__=='__main__':
     j=pd.read_csv('labels/join.csv')
     t0=time.time(); X=[]; ids=[]; labels=[]; units=[]; dates=[]
     for k,r in j.iterrows():
-        p=f'/tmp/w2h/dswp_audio/{int(r['clip'])}.wav'
+        p=f"/tmp/w2h/dswp_audio/{int(r['clip'])}.wav"
         if not os.path.exists(p): continue
         try: m=extract(p)
         except Exception as e:
