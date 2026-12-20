@@ -4,7 +4,7 @@
 
 > **Исследование продолжается · Research in progress.** This repository is an exploratory tool built on reused public data. It is **not** a proven translation of whale language. The latest independent check by Codex (2026-12-21) is summarised in [docs/CODEX_UPDATE.md](docs/CODEX_UPDATE.md) and supersedes several optimistic earlier model readings.
 
-[Upstream research project](https://github.com/DenisSergeevitch/whales2human) · [Evidence & formulas](docs/EVIDENCE_AND_FORMULAS.md) · [Data sources & credits](docs/SOURCES.md)
+[Upstream research project](https://github.com/DenisSergeevitch/whales2human) · [Evidence & formulas](docs/EVIDENCE_AND_FORMULAS.md) · [Data sources & credits](docs/SOURCES.md) · [Release v0.1.0](https://github.com/neurogen-dev/whale-coda-translator/releases/tag/v0.1.0)
 
 ## What it does
 
